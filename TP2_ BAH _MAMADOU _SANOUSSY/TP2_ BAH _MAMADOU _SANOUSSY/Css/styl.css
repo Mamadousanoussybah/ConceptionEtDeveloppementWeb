@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    height:664px;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background-image: url("../imge/font.png");
+}
+
+#containnerChat {
+    width: 800px; 
+    height: 600px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    border-width: 9px;
+    border-color: black;
+    margin-top: 15%;
+    margin-bottom: 15%;
+    
+}
+
+#messages-container {
+    flex: 1;
+    overflow-y: scroll;
+    background-color:burlywood;
+    color: white;
+    padding-bottom: 20px;
+    margin-bottom: 10px;
+}
+
+#user-info {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+#user-name {
+    font-weight: bold;
+    
+    margin-right: 10px;
+    font-variant: small-caps;
+    height: 1px;
+
+}
+
+#message-input {
+    flex: 1;
+    width: 500px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 130px;
+
+}
+
+#send-button {
+    
+    padding: 10px;
+    margin-left: 5px;
+    background-color: grey;
+}
+
+
+#status-panel {
+    width: 230px; 
+    height: 91%;
+    background-color: cornflowerblue;
+    position: absolute;
+   left: 0; 
+    
+    border-right: 1px solid #ccc; 
+    
+    
+}
+
+#user-status-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.user-status {
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+}
+
+.madate {
+    color:black;
+}

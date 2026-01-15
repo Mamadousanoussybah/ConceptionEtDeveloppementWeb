@@ -1,0 +1,76 @@
+*{
+    margin: 0px; padding:0px ; font-family: 'Montserrat',sans-serif;
+}
+body{
+
+    background-image:url("../image/font.png") ;
+
+   
+}
+
+
+.main{
+    background-color: white;
+    width: 800px;
+
+    height: 1050px;
+    margin: 20px auto;
+
+    
+}
+#corps {
+    display:flex;
+    
+}
+.left{
+       background-color: #fbb03b;
+       width: 33%;
+       
+       padding: 9px;
+
+}
+.right{
+        padding:5px;
+        background-color: white;
+        width: 67%;
+        padding: 35px ;
+    
+}
+
+#entete{
+    text-align: center;
+    padding: 5px;
+    background-color: chocolate;
+    
+}
+
+
+.profimage {
+       width: 95px;
+       height:200px;
+}
+.ligne{
+    border-left: 2px solid black;
+    height: 780px;
+    width: 2%;
+    margin-top:35;
+    float:left;
+}
+.name-div{
+    color: white;
+}
+.gras-texte{
+    font-size: 21px;
+    color:  rgb(19, 53, 131);
+    text-decoration: underline;
+}
+.gras{
+    color: rgb(19, 53, 131);
+
+}
+.p3{
+text-decoration: underline;
+font-size:18px ;
+color: rgb(19, 53, 131);
+}
+
